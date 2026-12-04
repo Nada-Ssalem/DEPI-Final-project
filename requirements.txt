@@ -1,0 +1,13 @@
+pandas
+numpy
+rapidfuzz
+pyarrow
+streamlit
+ollama
+google-genai
+python-dotenv
+matplotlib
+seaborn
+kagglehub
+jupyter
+ipykernel
